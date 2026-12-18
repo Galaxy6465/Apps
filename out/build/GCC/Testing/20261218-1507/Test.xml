@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-g++"
+	BuildStamp="20261218-1507-Experimental"
+	Name="galaxy-Lenovo-V15-G2-ITL-Ua"
+	Generator="ctest-3.28.3"
+	CompilerName="/usr/bin/g++"
+	CompilerVersion="14.2.0"
+	OSName="Linux"
+	Hostname="galaxy-Lenovo-V15-G2-ITL-Ua"
+	OSRelease="7.0.0-38-generic"
+	OSVersion="#38~24.04.4-Ubuntu SMP PREEMPT_DYNAMIC Mon Sep 14 16:37:11 UTC 2"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="140"
+	ProcessorCacheSize="6144"
+	NumberOfLogicalCPU="4"
+	NumberOfPhysicalCPU="2"
+	TotalVirtualMemory="6143"
+	TotalPhysicalMemory="3695"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="2800"
+	>
+	<Testing>
+		<StartDateTime>Dec 18 20:37 IST</StartDateTime>
+		<StartTestTime>1797606429</StartTestTime>
+		<TestList/>
+		<EndDateTime>Dec 18 20:37 IST</EndDateTime>
+		<EndTestTime>1797606429</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>
