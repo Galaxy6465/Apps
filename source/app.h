@@ -24,12 +24,13 @@ public:
     void Run()
     {
         while (!WindowShouldClose()) {
-            BeginDrawing();
-            ClearBackground(RAYWHITE);
-
             screenManager->ScreenState();
             Inputs();
             Update();
+            
+            BeginDrawing();
+            ClearBackground(RAYWHITE);
+            
             Render();
 
             EndDrawing();
@@ -47,7 +48,7 @@ private:
 
     void Update() {
         inspector.Render();
-        screenManager->Update();inspector.Render();
+        screenManager->Update();
     }
     
     void Render() {
